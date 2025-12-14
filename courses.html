@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Our Courses - RAFA-AudioVisual</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+    />
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="courses.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">RAFA-AUDIOVISUAL</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#courses">Courses</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="login.html">Enrollment</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="index.html#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="index.html#contact">Contact</a>
+            </li>
+          </ul>
+          <div class="lang-selector ms-3">
+            <a href="#" class="lang-btn">FR</a>
+            <a href="#" class="lang-btn">AR</a>
+            <a href="#" class="lang-btn active">EN</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+      <div class="container">
+        <h1>Our Training Courses</h1>
+        <p>Explore our comprehensive audiovisual and media training programs</p>
+      </div>
+    </section>
+
+    <!-- Filters Section -->
+    <section class="filters-section">
+      <div class="container">
+        <div class="row g-3 align-items-center">
+          <div class="col-lg-4 col-md-6">
+            <div class="search-box">
+              <input
+                type="text"
+                id="searchInput"
+                placeholder="Search courses..."
+              />
+              <i class="fas fa-search"></i>
+            </div>
+          </div>
+          <div class="col-lg-2 col-md-6">
+            <select class="filter-select w-100" id="categoryFilter">
+              <option value="all">All Categories</option>
+              <option value="production">Production</option>
+              <option value="editing">Editing</option>
+              <option value="photography">Photography</option>
+              <option value="animation">Animation</option>
+              <option value="audio">Audio</option>
+              <option value="documentary">Documentary</option>
+            </select>
+          </div>
+          <div class="col-lg-2 col-md-6">
+            <select class="filter-select w-100" id="levelFilter">
+              <option value="all">All Levels</option>
+              <option value="beginner">Beginner</option>
+              <option value="intermediate">Intermediate</option>
+              <option value="advanced">Advanced</option>
+            </select>
+          </div>
+          <div class="col-lg-2 col-md-6">
+            <select class="filter-select w-100" id="durationFilter">
+              <option value="all">All Durations</option>
+              <option value="short">1-4 weeks</option>
+              <option value="medium">1-3 months</option>
+              <option value="long">3+ months</option>
+            </select>
+          </div>
+          <div class="col-lg-2 col-md-6">
+            <select class="filter-select w-100" id="typeFilter">
+              <option value="all">All Types</option>
+              <option value="formation">Formation</option>
+              <option value="periodical">Periodical</option>
+            </select>
+          </div>
+          <div class="col-lg-2 col-md-12">
+            <div class="view-toggle">
+              <button class="view-btn active" id="gridViewBtn">
+                <i class="fas fa-th"></i>
+              </button>
+              <button class="view-btn" id="listViewBtn">
+                <i class="fas fa-list"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Results Info -->
+    <section class="container">
+      <div class="results-info">
+        <div class="results-count">
+          Showing <span id="resultsCount">18</span> courses
+        </div>
+        <select class="sort-select" id="sortSelect">
+          <option value="popular">Most Popular</option>
+          <option value="newest">Newest First</option>
+          <option value="price-low">Price: Low to High</option>
+          <option value="price-high">Price: High to Low</option>
+          <option value="duration">Duration</option>
+        </select>
+      </div>
+    </section>
+
+    <!-- Courses Container -->
+    <section class="container" id="coursesContainer">
+      <!-- Grid View -->
+      <div class="courses-grid" id="gridView">
+        <!-- Course Card 1 -->
+        <div
+          class="course-card-grid"
+          data-category="production"
+          data-level="beginner"
+          data-duration="medium"
+          data-type="formation"
+        >
+          <div class="course-image">
+            <img
+              src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?w=600"
+              alt="Video Production"
+            />
+            <span class="course-badge popular">Popular</span>
+          </div>
+          <div class="course-content">
+            <div class="course-category">Production • Formation</div>
+            <h3 class="course-title">Professional Video Production</h3>
+            <p class="course-description">
+              Master the fundamentals of video production from pre-production to
+              final delivery.
+            </p>
+            <div class="course-meta">
+              <span><i class="fas fa-clock"></i> 12 weeks</span>
+              <span><i class="fas fa-signal"></i> Beginner</span>
+            </div>
+            <div class="course-footer">
+              <div class="course-price">$599</div>
+              <a href="./course-detail.html" class="course-btn">Enroll Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Course Card 2 -->
+        <div
+          class="course-card-grid"
+          data-category="editing"
+          data-level="intermediate"
+          data-duration="medium"
+          data-type="formation"
+        >
+          <div class="course-image">
+            <img
+              src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=600"
+              alt="Video Editing"
+            />
+            <span class="course-badge">New</span>
+          </div>
+          <div class="course-content">
+            <div class="course-category">Editing • Formation</div>
+            <h3 class="course-title">
+              Advanced Video Editing with Premiere Pro
+            </h3>
+            <p class="course-description">
+              Learn advanced editing techniques and workflows with Adobe
+              Premiere Pro.
+            </p>
+            <div class="course-meta">
+              <span><i class="fas fa-clock"></i> 10 weeks</span>
+              <span><i class="fas fa-signal"></i> Intermediate</span>
+            </div>
+            <div class="course-footer">
+              <div class="course-price">$499</div>
+              <a href="./course-detail.html" class="course-btn">Enroll Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Course Card 3 -->
+        <div
+          class="course-card-grid"
+          data-category="photography"
+          data-level="beginner"
+          data-duration="short"
+          data-type="periodical"
+        >
+          <div class="course-image">
+            <img
+              src="https://images.unsplash.com/photo-1452587925148-ce544e77e70d?w=600"
+              alt="Photography"
+            />
+          </div>
+          <div class="course-content">
+            <div class="course-category">Photography • Periodical</div>
+            <h3 class="course-title">Digital Photography Fundamentals</h3>
+            <p class="course-description">
+              Start your photography journey with essential techniques and
+              camera skills.
+            </p>
+            <div class="course-meta">
+              <span><i class="fas fa-clock"></i> 4 weeks</span>
+              <span><i class="fas fa-signal"></i> Beginner</span>
+            </div>
+            <div class="course-footer">
+              <div class="course-price">$299</div>
+              <a href="./course-detail.html" class="course-btn">Enroll Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Course Card 4 -->
+        <div
+          class="course-card-grid"
+          data-category="animation"
+          data-level="intermediate"
+          data-duration="long"
+          data-type="formation"
+        >
+          <div class="course-image">
+            <img
+              src="https://images.unsplash.com/photo-1551731409-43eb3e517a1a?w=600"
+              alt="Motion Graphics"
+            />
+            <span class="course-badge popular">Popular</span>
+          </div>
+          <div class="course-content">
+            <div class="course-category">Animation • Formation</div>
+            <h3 class="course-title">Motion Graphics & Animation</h3>
+            <p class="course-description">
+              Create stunning motion graphics and animations using After
+              Effects.
+            </p>
+            <div class="course-meta">
+              <span><i class="fas fa-clock"></i> 16 weeks</span>
+              <span><i class="fas fa-signal"></i> Intermediate</span>
+            </div>
+            <div class="course-footer">
+              <div class="course-price">$699</div>
+              <a href="./course-detail.html" class="course-btn">Enroll Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Course Card 5 -->
+        <div
+          class="course-card-grid"
+          data-category="audio"
+          data-level="beginner"
+          data-duration="medium"
+          data-type="periodical"
+        >
+          <div class="course-image">
+            <img
+              src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?w=600"
+              alt="Sound Design"
+            />
+          </div>
+          <div class="course-content">
+            <div class="course-category">Audio • Periodical</div>
+            <h3 class="course-title">Sound Design & Audio Production</h3>
+            <p class="course-description">
+              Master audio recording, mixing, and sound design for various
+              media.
+            </p>
+            <div class="course-meta">
+              <span><i class="fas fa-clock"></i> 8 weeks</span>
+              <span><i class="fas fa-signal"></i> Beginner</span>
+            </div>
+            <div class="course-footer">
+              <div class="course-price">$449</div>
+              <a href="./course-detail.html" class="course-btn">Enroll Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Course Card 6 -->
+        <div
+          class="course-card-grid"
+          data-category="documentary"
+          data-level="advanced"
+          data-duration="long"
+          data-type="formation"
+        >
+          <div class="course-image">
+            <img
+              src="https://images.unsplash.com/photo-1485846234645-a62644f84728?w=600"
+              alt="Documentary"
+            />
+          </div>
+          <div class="course-content">
+            <div class="course-category">Documentary • Formation</div>
+            <h3 class="course-title">Documentary Filmmaking Masterclass</h3>
+            <p class="course-description">
+              Tell compelling stories through documentary production and
+              storytelling.
+            </p>
+            <div class="course-meta">
+              <span><i class="fas fa-clock"></i> 20 weeks</span>
+              <span><i class="fas fa-signal"></i> Advanced</span>
+            </div>
+            <div class="course-footer">
+              <div class="course-price">$799</div>
+              <a href="./course-detail.html" class="course-btn">Enroll Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Course Card 7 -->
+        <div
+          class="course-card-grid"
+          data-category="editing"
+          data-level="advanced"
+          data-duration="medium"
+          data-type="periodical"
+        >
+          <div class="course-image">
+            <img
+              src="https://images.unsplash.com/photo-1536240478700-b869070f9279?w=600"
+              alt="Color Grading"
+            />
+            <span class="course-badge">New</span>
+          </div>
+          <div class="course-content">
+            <div class="course-category">Editing • Periodical</div>
+            <h3 class="course-title">Professional Color Grading</h3>
+            <p class="course-description">
+              Advanced color grading techniques using DaVinci Resolve.
+            </p>
+            <div class="course-meta">
+              <span><i class="fas fa-clock"></i> 8 weeks</span>
+              <span><i class="fas fa-signal"></i> Advanced</span>
+            </div>
+            <div class="course-footer">
+              <div class="course-price">$549</div>
+              <a href="./course-detail.html" class="course-btn">Enroll Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Course Card 8 -->
+        <div
+          class="course-card-grid"
+          data-category="production"
+          data-level="intermediate"
+          data-duration="short"
+          data-type="formation"
+        >
+          <div class="course-image">
+            <img
+              src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=600"
+              alt="Cinematography"
+            />
+            <span class="course-badge popular">Popular</span>
+          </div>
+          <div class="course-content">
+            <div class="course-category">Production • Formation</div>
+            <h3 class="course-title">Cinematography Essentials</h3>
+            <p class="course-description">
+              Learn camera operation, lighting, and composition for cinematic
+              visuals.
+            </p>
+            <div class="course-meta">
+              <span><i class="fas fa-clock"></i> 6 weeks</span>
+              <span><i class="fas fa-signal"></i> Intermediate</span>
+            </div>
+            <div class="course-footer">
+              <div class="course-price">$529</div>
+              <a href="./course-detail.html" class="course-btn">Enroll Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Course Card 9 -->
+        <div
+          class="course-card-grid"
+          data-category="photography"
+          data-level="advanced"
+          data-duration="medium"
+          data-type="periodical"
+        >
+          <div class="course-image">
+            <img
+              src="https://images.unsplash.com/photo-1542038784456-1ea8e935640e?w=600"
+              alt="Portrait Photography"
+            />
+          </div>
+          <div class="course-content">
+            <div class="course-category">Photography • Periodical</div>
+            <h3 class="course-title">Portrait & Studio Photography</h3>
+            <p class="course-description">
+              Master portrait photography techniques and studio lighting setups.
+            </p>
+            <div class="course-meta">
+              <span><i class="fas fa-clock"></i> 10 weeks</span>
+              <span><i class="fas fa-signal"></i> Advanced</span>
+            </div>
+            <div class="course-footer">
+              <div class="course-price">$649</div>
+              <a href="./course-detail.html" class="course-btn">Enroll Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- List View -->
+      <div class="courses-list hidden" id="listView">
+        <!-- List items will be populated dynamically -->
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-4 mb-4 mb-lg-0">
+            <h5>RAFA-AUDIOVISUAL</h5>
+            <p class="mb-3" style="color: rgba(255, 255, 255, 0.8)">
+              Careers, skills, future
+            </p>
+            <div class="social-icons">
+              <a href="#" class="social-icon"
+                ><i class="fab fa-facebook-f"></i
+              ></a>
+              <a href="#" class="social-icon"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a href="#" class="social-icon"
+                ><i class="fab fa-linkedin-in"></i
+              ></a>
+              <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+          <div class="col-lg-4 mb-4 mb-lg-0">
+            <h5>Quick Links</h5>
+            <ul class="footer-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="#courses">Courses</a></li>
+              <li><a href="login.html">Enrollment</a></li>
+              <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-4">
+            <h5>Contact</h5>
+            <ul class="footer-links">
+              <li>
+                <i class="fas fa-map-marker-alt me-2"></i> Algiers, Algeria
+              </li>
+              <li><i class="fas fa-phone me-2"></i> +213 XXX XXX XXX</li>
+              <li>
+                <i class="fas fa-envelope me-2"></i>
+                contact@rafa-audiovisual.com
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="copyright">
+          © 2025 RAFA-AudioVisual - All rights reserved
+        </div>
+      </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/213XXXXXXXXX" class="whatsapp-float" target="_blank">
+      <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="courses.js"></script>
+  </body>
+</html>

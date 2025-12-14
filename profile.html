@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RAFA-AudioVisual - My Profile</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="profile.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">RAFA-AUDIOVISUAL</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html#home">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="index.html#courses">Courses</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="index.html#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="index.html#contact">Contact</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="profile.html">Profile</a>
+            </li>
+          </ul>
+          <div class="lang-selector ms-3">
+            <a href="#" class="lang-btn">FR</a>
+            <a href="#" class="lang-btn">AR</a>
+            <a href="#" class="lang-btn active">EN</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Profile Section -->
+    <section class="profile-section">
+      <div class="container">
+        <!-- Profile Header -->
+        <div class="profile-header text-center">
+          <div class="profile-avatar">
+            <i class="fas fa-user"></i>
+          </div>
+          <h1 class="profile-name">John Doe</h1>
+          <p class="profile-email">john.doe@example.com</p>
+
+          <div class="profile-stats">
+            <div class="stat-item">
+              <div class="stat-number">5</div>
+              <div class="stat-label">Active Courses</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">12</div>
+              <div class="stat-label">Completed</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">8</div>
+              <div class="stat-label">Certificates</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Profile Content -->
+        <div class="profile-content">
+          <!-- Sidebar -->
+          <div class="profile-sidebar">
+            <div class="profile-card">
+              <ul class="nav-menu">
+                <li>
+                  <a
+                    href="#"
+                    class="active"
+                    onclick="showSection('courses'); return false;"
+                    ><i class="fas fa-video"></i> My Courses</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="#"
+                    onclick="showSection('certificates'); return false;"
+                    ><i class="fas fa-certificate"></i> Certificates</a
+                  >
+                </li>
+                <li>
+                  <a href="#" onclick="showSection('settings'); return false;"
+                    ><i class="fas fa-cog"></i> Settings</a
+                  >
+                </li>
+                <li>
+                  <a href="#" onclick="showSection('security'); return false;"
+                    ><i class="fas fa-lock"></i> Security</a
+                  >
+                </li>
+                <li>
+                  <a href="login.html"
+                    ><i class="fas fa-sign-out-alt"></i> Logout</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Main Content -->
+          <div class="profile-main">
+            <!-- My Courses Section -->
+            <div class="profile-card" id="coursesSection">
+              <h3 class="section-title">My Courses</h3>
+              <div class="course-grid">
+                <div class="course-item">
+                  <div class="course-image">
+                    <i class="fas fa-video"></i>
+                  </div>
+                  <div class="course-content">
+                    <h5 class="course-title">Video Production Basics</h5>
+                    <div class="progress-bar-wrapper">
+                      <div class="progress-bar-fill" style="width: 75%"></div>
+                    </div>
+                    <p class="progress-text">75% Complete</p>
+                  </div>
+                </div>
+
+                <div class="course-item">
+                  <div class="course-image">
+                    <i class="fas fa-film"></i>
+                  </div>
+                  <div class="course-content">
+                    <h5 class="course-title">Video Editing Masterclass</h5>
+                    <div class="progress-bar-wrapper">
+                      <div class="progress-bar-fill" style="width: 45%"></div>
+                    </div>
+                    <p class="progress-text">45% Complete</p>
+                  </div>
+                </div>
+
+                <div class="course-item">
+                  <div class="course-image">
+                    <i class="fas fa-camera"></i>
+                  </div>
+                  <div class="course-content">
+                    <h5 class="course-title">Photography Essentials</h5>
+                    <div class="progress-bar-wrapper">
+                      <div class="progress-bar-fill" style="width: 90%"></div>
+                    </div>
+                    <p class="progress-text">90% Complete</p>
+                  </div>
+                </div>
+
+                <div class="course-item">
+                  <div class="course-image">
+                    <i class="fas fa-play-circle"></i>
+                  </div>
+                  <div class="course-content">
+                    <h5 class="course-title">Motion Design Pro</h5>
+                    <div class="progress-bar-wrapper">
+                      <div class="progress-bar-fill" style="width: 30%"></div>
+                    </div>
+                    <p class="progress-text">30% Complete</p>
+                  </div>
+                </div>
+
+                <div class="course-item">
+                  <div class="course-image">
+                    <i class="fas fa-microphone"></i>
+                  </div>
+                  <div class="course-content">
+                    <h5 class="course-title">Sound Design Fundamentals</h5>
+                    <div class="progress-bar-wrapper">
+                      <div class="progress-bar-fill" style="width: 60%"></div>
+                    </div>
+                    <p class="progress-text">60% Complete</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Certificates Section -->
+            <div
+              class="profile-card"
+              id="certificatesSection"
+              style="display: none"
+            >
+              <h3 class="section-title">My Certificates</h3>
+              <div class="course-grid">
+                <div class="course-item">
+                  <div
+                    class="course-image"
+                    style="
+                      background: linear-gradient(
+                        135deg,
+                        var(--primary-orange) 0%,
+                        #ff8c5a 100%
+                      );
+                    "
+                  >
+                    <i class="fas fa-award"></i>
+                  </div>
+                  <div class="course-content">
+                    <h5 class="course-title">Video Production Certificate</h5>
+                    <p class="progress-text">Issued: January 2025</p>
+                    <button class="btn-primary-custom w-100 mt-2">
+                      Download
+                    </button>
+                  </div>
+                </div>
+
+                <div class="course-item">
+                  <div
+                    class="course-image"
+                    style="
+                      background: linear-gradient(
+                        135deg,
+                        var(--primary-orange) 0%,
+                        #ff8c5a 100%
+                      );
+                    "
+                  >
+                    <i class="fas fa-award"></i>
+                  </div>
+                  <div class="course-content">
+                    <h5 class="course-title">Photography Basics Certificate</h5>
+                    <p class="progress-text">Issued: December 2024</p>
+                    <button class="btn-primary-custom w-100 mt-2">
+                      Download
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Settings Section -->
+            <div
+              class="profile-card"
+              id="settingsSection"
+              style="display: none"
+            >
+              <h3 class="section-title">Account Settings</h3>
+              <form>
+                <div class="row">
+                  <div class="col-md-6">
+                    <div class="form-group">
+                      <label>First Name</label>
+                      <input type="text" class="form-control" value="John" />
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="form-group">
+                      <label>Last Name</label>
+                      <input type="text" class="form-control" value="Doe" />
+                    </div>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label>Email Address</label>
+                  <input
+                    type="email"
+                    class="form-control"
+                    value="john.doe@example.com"
+                  />
+                </div>
+                <div class="form-group">
+                  <label>Phone Number</label>
+                  <input
+                    type="tel"
+                    class="form-control"
+                    value="+213 XXX XXX XXX"
+                  />
+                </div>
+                <div class="form-group">
+                  <label>Bio</label>
+                  <textarea class="form-control" rows="4">
+Passionate about audiovisual production and storytelling...</textarea
+                  >
+                </div>
+                <div class="d-flex gap-2">
+                  <button type="submit" class="btn-primary-custom">
+                    Save Changes
+                  </button>
+                  <button type="button" class="btn-secondary-custom">
+                    Cancel
+                  </button>
+                </div>
+              </form>
+            </div>
+
+            <!-- Security Section -->
+            <div
+              class="profile-card"
+              id="securitySection"
+              style="display: none"
+            >
+              <h3 class="section-title">Security Settings</h3>
+              <form>
+                <div class="form-group">
+                  <label>Current Password</label>
+                  <input
+                    type="password"
+                    class="form-control"
+                    placeholder="Enter current password"
+                  />
+                </div>
+                <div class="form-group">
+                  <label>New Password</label>
+                  <input
+                    type="password"
+                    class="form-control"
+                    placeholder="Enter new password"
+                  />
+                </div>
+                <div class="form-group">
+                  <label>Confirm New Password</label>
+                  <input
+                    type="password"
+                    class="form-control"
+                    placeholder="Confirm new password"
+                  />
+                </div>
+                <button type="submit" class="btn-primary-custom">
+                  Update Password
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-4 mb-4 mb-lg-0">
+            <h5>RAFA-AUDIOVISUAL</h5>
+            <p class="mb-3" style="color: rgba(255, 255, 255, 0.8)">
+              Careers, skills, future
+            </p>
+            <div class="social-icons">
+              <a href="#" class="social-icon"
+                ><i class="fab fa-facebook-f"></i
+              ></a>
+              <a href="#" class="social-icon"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a href="#" class="social-icon"
+                ><i class="fab fa-linkedin-in"></i
+              ></a>
+              <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+          <div class="col-lg-4 mb-4 mb-lg-0">
+            <h5>Quick Links</h5>
+            <ul class="footer-links">
+              <li><a href="index.html#home">Home</a></li>
+              <li><a href="index.html#courses">Courses</a></li>
+              <li><a href="register.html">Enrollment</a></li>
+              <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-4">
+            <h5>Contact</h5>
+            <ul class="footer-links">
+              <li>
+                <i class="fas fa-map-marker-alt me-2"></i> Algiers, Algeria
+              </li>
+              <li><i class="fas fa-phone me-2"></i> +213 XXX XXX XXX</li>
+              <li>
+                <i class="fas fa-envelope me-2"></i>
+                contact@rafa-audiovisual.com
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="copyright">
+          © 2025 RAFA-AudioVisual - All rights reserved
+        </div>
+      </div>
+    </footer>
+
+    <a href="https://wa.me/213XXXXXXXXX" class="whatsapp-float" target="_blank">
+      <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="profile.js"></script>
+  </body>
+</html>
